@@ -1,6 +1,6 @@
 설계
 ---
-[ERD](https://github.com/hyeonwoody/hyeonworld/wiki/Structure)
+[ERD](https://github.com/hyeonwoody/not-todo-list/wiki/Structure)
 
 성과
 ---
