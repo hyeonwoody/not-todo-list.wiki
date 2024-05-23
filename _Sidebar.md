@@ -4,4 +4,4 @@
 
 성과
 ---
-[Spring Security](https://github.com/hyeonwoody/not-todo-list/wiki/Spring-Security-With-JWT)
+[Spring Security with JWT](https://github.com/hyeonwoody/not-todo-list/wiki/Spring-Security-With-JWT)
